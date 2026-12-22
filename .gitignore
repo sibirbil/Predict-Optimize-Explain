@@ -13,3 +13,9 @@ notes/
 scenario_outputs/
 __pycache__/
 *.pyc
+
+# Data that is not distributed with the code
+outputs/pao/results/month_cache/**/*.npz
+oos_predictions_*.parquet
+runtime_universe500/data/X_test.parquet
+runtime_universe500/data/metadata*.parquet
